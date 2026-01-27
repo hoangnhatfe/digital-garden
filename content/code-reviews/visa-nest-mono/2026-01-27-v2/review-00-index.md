@@ -1,9 +1,21 @@
-# 🔍 Code Review v2: visa-nest-mono
+# 🔍 Deep Code Review v2: visa-nest-mono
 
 **Project:** visa-nest-mono (Nx Monorepo)  
 **Tech Stack:** NestJS, Prisma, GraphQL, Next.js, Better Auth  
 **Review Date:** 2026-01-27 (v2 - After 28 new commits)  
 **Reviewer:** Claude (Anthropic)
+
+---
+
+## 📚 Review Documents
+
+| # | Document | Description |
+|---|----------|-------------|
+| 1 | [[review-01-schema-design]] | New models: Order, Visa, Process, National, GroupNation |
+| 2 | [[review-02-new-services]] | VisaProcessingService, OrderService (CQRS) |
+| 3 | [[review-03-security-audit]] | 🔴 Critical auth issues still present |
+| 4 | [[review-04-code-quality]] | Type safety, patterns, maintainability |
+| 5 | [[review-05-recommendations]] | Prioritized action plan |
 
 ---
 
