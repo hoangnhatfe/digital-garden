@@ -10,7 +10,6 @@ title: Hoàng Nhật's Digital Garden 🌱
 
 - [[code-reviews/index|🔍 Code Reviews]] - Technical code reviews & analysis
 - [[research/index|📊 Research]] - Market analysis & research reports
-- [[projects/index|📁 Projects]] - Dự án đang phát triển
 
 ## 🆕 Recent
 
