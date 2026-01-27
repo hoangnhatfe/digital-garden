@@ -13,7 +13,6 @@ title: Hoàng Nhật's Digital Garden 🌱
 
 ## 🆕 Recent
 
-- [[research/gold-political-analysis-2025-2026|🥇 Gold & Politics 2025-2026]] - Phân tích vàng & chính trị (2026-01-27)
 - [[code-reviews/visa-nest-mono/2026-01-27/review-00-index|visa-nest-mono Review]] - Deep review NestJS monorepo (2026-01-27)
 
 ---
